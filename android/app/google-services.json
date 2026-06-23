@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102777272468",
+    "project_id": "nachisto-4f268",
+    "storage_bucket": "nachisto-4f268.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102777272468:android:ce53a8a634d6b95d4f5c81",
+        "android_client_info": {
+          "package_name": "com.mycompany.newproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy8wcYgkM1S1H1MvFqO_PXshwvr9EecSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
